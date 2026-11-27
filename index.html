@@ -22,11 +22,12 @@
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/styles.css?v=20261102b">
 <link rel="stylesheet" href="css/horizonte.css?v=20261101m">
+<link rel="stylesheet" href="css/miradas.css?v=20261127">
 <script src="js/marco.js?v=20261109"></script>
 </head>
 <body>
 
-  <a class="skip-link" href="#fundamentos">Saltar al contenido</a>
+  <a class="skip-link" href="#miradas">Saltar al contenido</a>
 
   <!-- Iconografía de línea (planos, agrimensura) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -115,11 +116,134 @@
         El ordenamiento territorial no es solo un mapa técnico: es la herramienta ciudadana que define dónde vivimos, cómo producimos, cómo cuidamos nuestros arroyos y de qué forma crecen nuestras ciudades y pueblos con justicia social, servicios y equilibrio ambiental.
       </p>
       <div class="hero-buttons">
-        <a href="#sendas" class="btn btn-ocre">Recorrer las Sendas del Plan <svg class="ico-inline" aria-hidden="true"><use href="#i-abajo"/></svg></a>
+        <a href="#miradas" class="btn btn-ocre">Elegí cómo leer el Plan <svg class="ico-inline" aria-hidden="true"><use href="#i-abajo"/></svg></a>
         <a href="#documentos" class="btn btn-linea">Descargar los siete tomos (PDF) <svg class="ico-inline" aria-hidden="true"><use href="#i-descarga"/></svg></a>
       </div>
     </div>
     <p class="hero-fuente" aria-hidden="true">Cartografía: Caminería del Partido · CMDOT 2023</p>
+  </section>
+
+
+  <!-- TRES MIRADAS: Asomarse, Recorrer, Habitar. No ocultan nada: cambian el orden y la profundidad -->
+  <section class="miradas" id="miradas" aria-labelledby="miradas-h">
+    <div class="container">
+      <div class="miradas-cab">
+        <span class="section-tag">Tres maneras de leer el Plan</span>
+        <h3 id="miradas-h">¿Cuánto tiempo tenés para el Plan?</h3>
+        <p>El Plan es largo porque el territorio es largo. Elegí una mirada: ninguna esconde nada, sólo cambia el orden y la profundidad. Podés pasar de una a otra cuando quieras, y todo el sitio sigue abierto más abajo.</p>
+      </div>
+
+      <div class="miradas-tabs" role="tablist" aria-label="Elegí una mirada">
+        <button type="button" role="tab" class="mirada-tab" id="tab-asomarse" data-mirada="asomarse" aria-controls="panel-asomarse" aria-selected="true">
+          <svg class="mirada-dibujo" viewBox="0 0 240 64" aria-hidden="true">
+            <path class="md-horizonte" d="M4 40 C 60 36, 120 42, 236 38"/>
+            <circle class="md-nodo" cx="120" cy="40" r="6"/>
+          </svg>
+          <span class="mirada-nombre">Asomarse</span>
+          <span class="mirada-tiempo">lo que dura un mate · 5 minutos</span>
+          <span class="mirada-desc">El Plan en una pantalla: qué es, sus cuatro Sendas, una cifra, tu pueblo y una pregunta.</span>
+        </button>
+        <button type="button" role="tab" class="mirada-tab" id="tab-recorrer" data-mirada="recorrer" aria-controls="panel-recorrer" aria-selected="false" tabindex="-1">
+          <svg class="mirada-dibujo" viewBox="0 0 240 64" aria-hidden="true">
+            <path class="md-horizonte" d="M4 46 C 50 30, 90 54, 130 36 S 200 26, 236 40"/>
+            <circle class="md-nodo" cx="24" cy="40" r="4.5"/><circle class="md-nodo" cx="62" cy="39" r="4.5"/><circle class="md-nodo" cx="100" cy="44" r="4.5"/><circle class="md-nodo" cx="134" cy="35" r="4.5"/><circle class="md-nodo" cx="170" cy="31" r="4.5"/><circle class="md-nodo" cx="204" cy="33" r="4.5"/><circle class="md-nodo" cx="232" cy="39" r="4.5"/>
+          </svg>
+          <span class="mirada-nombre">Recorrer</span>
+          <span class="mirada-tiempo">una tarde · 30 a 40 minutos</span>
+          <span class="mirada-desc">Siete paradas guiadas por el sitio, de los fundamentos a tu pueblo y al Buzón.</span>
+        </button>
+        <button type="button" role="tab" class="mirada-tab" id="tab-habitar" data-mirada="habitar" aria-controls="panel-habitar" aria-selected="false" tabindex="-1">
+          <svg class="mirada-dibujo" viewBox="0 0 240 64" aria-hidden="true">
+            <path class="md-horizonte" d="M4 22 C 60 50, 110 10, 160 34 S 220 52, 236 20"/>
+            <path class="md-horizonte md-2" d="M4 48 C 50 14, 120 56, 170 24 S 222 18, 236 50"/>
+            <path class="md-horizonte md-3" d="M4 34 C 70 40, 100 26, 140 38 S 210 30, 236 34"/>
+            <circle class="md-nodo" cx="84" cy="33" r="5"/><circle class="md-nodo" cx="152" cy="33" r="5"/><circle class="md-nodo" cx="212" cy="36" r="5"/>
+          </svg>
+          <span class="mirada-nombre">Habitar</span>
+          <span class="mirada-tiempo">una temporada · para estudiar y discutir</span>
+          <span class="mirada-desc">Los siete tomos, las 46 Líneas con sus preguntas, el estudio de los pueblos y los datos del Partido.</span>
+        </button>
+      </div>
+
+      <!-- ASOMARSE -->
+      <div class="mirada-panel" id="panel-asomarse" role="tabpanel" aria-labelledby="tab-asomarse">
+        <div class="asomarse">
+          <article class="as-bloque as-que">
+            <span class="as-n">Qué es</span>
+            <p>El Plan de Ordenamiento Territorial del Partido, escrito por el Consejo Municipal (CMDOT, 2020–2035), no dibuja un modelo ideal para que otros lo ejecuten después: <strong>da rumbos que se abren con la comunidad</strong>, a medida que aparecen las ocasiones. Hoy está en su edición 2026, en siete tomos.</p>
+          </article>
+          <article class="as-bloque as-palabras">
+            <span class="as-n">Tres palabras</span>
+            <dl>
+              <div><dt>Líneas</dt><dd>los trayectos de la vida común: de personas, instituciones, animales, aguas y suelos.</dd></div>
+              <div><dt>Sendas</dt><dd>los rumbos que se abren entre lo que la gente anhela, lo técnicamente posible y los intereses en juego.</dd></div>
+              <div><dt>Ocasiones</dt><dd>los lugares y momentos donde varias líneas se anudan y algo puede hacerse.</dd></div>
+            </dl>
+          </article>
+          <article class="as-bloque as-sendas">
+            <span class="as-n">Cuatro Sendas</span>
+            <ul>
+              <li style="--c:#4A7C3F"><a href="#sendas" data-ir-senda="comunidad"><b>Comunidad</b> priorizar el crecimiento del entretejido comunitario.</a></li>
+              <li style="--c:#7BAF5E"><a href="#sendas" data-ir-senda="ambiente"><b>Ambiente</b> un entorno único, natural y social, abierto al cambio.</a></li>
+              <li style="--c:#8B2020"><a href="#sendas" data-ir-senda="produccion"><b>Producción y Comercio</b> trabajo digno y riqueza compartida sin agotar suelo, agua y paisaje.</a></li>
+              <li style="--c:#C8973A"><a href="#sendas" data-ir-senda="habitar"><b>Habitar</b> pensar la vivienda desde la abundancia y no desde la escasez.</a></li>
+            </ul>
+          </article>
+          <article class="as-bloque as-cifra">
+            <span class="as-n">Una cifra</span>
+            <p class="as-num">26.510</p>
+            <p>habitantes en 2022. Por primera vez en setenta años, <strong>los pueblos crecen más que la cabecera</strong>: reúnen el 14,1 % de la población y sus viviendas aumentaron un 66 %.</p>
+          </article>
+          <article class="as-bloque as-lugar">
+            <span class="as-n">Tu lugar</span>
+            <label for="asomarseLugar">¿Dónde vivís?</label>
+            <div class="as-elegir">
+              <select id="asomarseLugar">
+                <option value="">Elegí…</option>
+                <option value="cabecera">San Andrés de Giles (ciudad)</option>
+                <option value="azcuenaga">Azcuénaga</option>
+                <option value="cucullu">Cucullú</option>
+                <option value="franklin">Franklin</option>
+                <option value="solis">Solís</option>
+                <option value="alberto">San Alberto</option>
+                <option value="tuyuti">Tuyutí</option>
+                <option value="espil">Villa Espil</option>
+                <option value="ruiz">Villa Ruiz</option>
+                <option value="parajes">Un paraje rural</option>
+              </select>
+              <button type="button" class="btn btn-tierra btn-sm" id="asomarseVer">Ver qué dice el Plan</button>
+            </div>
+          </article>
+          <article class="as-bloque as-pregunta">
+            <span class="as-n">Una pregunta para llevarse</span>
+            <p class="as-preg">¿Podrá el Partido seguir siendo frontera sin convertirse en periferia?</p>
+            <div class="as-acciones">
+              <a href="#participacion" class="btn btn-ocre btn-sm" id="asomarseOpinar">Dar mi opinión</a>
+              <a href="#miradas" class="btn btn-linea btn-sm" data-a-mirada="recorrer">Quiero recorrerlo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- RECORRER -->
+      <div class="mirada-panel" id="panel-recorrer" role="tabpanel" aria-labelledby="tab-recorrer" hidden>
+        <div class="itinerario-cab">
+          <p>Siete paradas por esta misma página, en <span id="total-recorrer">unos 37 minutos</span>. Al empezar aparece abajo un hilo con el paso en que estás, para seguir o volver. Si te vas por tu cuenta, el hilo te acompaña.</p>
+          <button type="button" class="btn btn-ocre" data-empezar="recorrer" id="empezar-recorrer">Empezar el recorrido</button>
+        </div>
+        <ol class="itinerario" id="itinerario-recorrer"></ol>
+      </div>
+
+      <!-- HABITAR -->
+      <div class="mirada-panel" id="panel-habitar" role="tabpanel" aria-labelledby="tab-habitar" hidden>
+        <div class="itinerario-cab">
+          <p>Para estudiar, enseñar o discutir el Plan: el texto completo de los tomos (para leer o escuchar en voz alta), las preguntas abiertas y los datos del Partido, en <span id="total-habitar">varias sesiones</span>. El sitio recuerda en este equipo qué pasos ya visitaste.</p>
+          <button type="button" class="btn btn-ocre" data-empezar="habitar" id="empezar-habitar">Empezar a habitar el Plan</button>
+        </div>
+        <ol class="itinerario" id="itinerario-habitar"></ol>
+        <p class="itinerario-nota">Habitar no es ocupar: es entrar a formar parte de un lugar que ya tiene vida. Leer el Plan así es también la condición para discutirlo.</p>
+      </div>
+    </div>
   </section>
 
   <!-- CIFRAS DEL PLAN -->
@@ -196,7 +320,7 @@
     <div class="container">
       <div class="section-title-group">
         <span class="section-tag">El sitio en un vistazo</span>
-        <h3 id="recorrer-h">Recorrer el Plan</h3>
+        <h3 id="recorrer-h">Todas las pestañas del sitio</h3>
         <svg class="regla" viewBox="0 0 300 12" aria-hidden="true"><path d="M2 7 C 60 4, 110 9, 160 6 S 250 4, 298 7"/></svg>
         <p>Cada pestaña, con una imagen y lo que se encuentra en ella. Las marcadas con ↗ son herramientas de datos que se abren aparte.</p>
       </div>
@@ -882,5 +1006,6 @@
   <script src="js/plan.js?v=20261022"></script>
   <script src="js/app.js?v=20261030"></script>
   <script src="js/lector.js?v=20261030"></script>
+  <script src="js/miradas.js?v=20261127"></script>
 </body>
 </html>
